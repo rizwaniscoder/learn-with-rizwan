@@ -1,0 +1,11 @@
+🧠 Daily AI Brief — December 18
+Anthropic just put $100M behind Claude's biology hypotheses — scientists apply in January to test them at the bench. Same week: OpenAI's Beal's conjecture claim, Google Lyria 4 for music, Irregular at $1.5B for red-teaming, and OpenAI's $20B round stuck at $11B.
+Today's brief covers:
+→ Claude Conjectures catalog + $100M grants to scientists who test Claude's biology candidates
+→ GPT-6.3 Astra's 24-hour persistent mode and Amazon Ergo's first US open-weight coding frontier
+→ Irregular's $200M Series B and Aikido's $370M Series C validate AI security as a buyable retainer
+Full 5-min read 👇
+https://github.com/rizwaniscoder/learn-with-rizwan/blob/main/briefings/2026/12/2026-12-18.md
+Not on the channel yet?
+https://whatsapp.com/channel/0029VbCDx73CcW4ob8VTJt2u
+#AI #Startups #LearnWithRizwan
